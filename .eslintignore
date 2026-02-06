@@ -1,0 +1,3 @@
+# Ignore old non-grouped folders (we use grouped routes with expo-router)
+app/auth/
+app/tabs/
